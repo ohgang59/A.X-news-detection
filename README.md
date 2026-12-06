@@ -1,6 +1,5 @@
 # AX COVID-19 · GitHub Pages 전용
 
-**GitHub만 있으면 됩니다. Render, GPU, Docker, Python 설치와 API 키가 필요 없습니다.**
 
 ## 배포 방법
 
